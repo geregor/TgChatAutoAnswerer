@@ -1,0 +1,7 @@
+{
+  "api_key": "",
+  "base_url": "https://openrouter.ai/api/v1",
+  "app_url": "",
+  "app_name": "TgChatAutoAnswerer",
+  "default_model": ""
+}

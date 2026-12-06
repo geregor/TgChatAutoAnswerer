@@ -1,0 +1,22 @@
+.venv
+__pycache__/
+*.pyc
+.idea/
+*.pdf
+ModelPromotion
+sshkey
+sshkey.pub
+data/avatars
+data/gallery
+data/assets
+*.bin
+# секреты и рантайм-данные — не публиковать
+.env
+data/openrouter.json
+data/accounts.json
+data/accounts.migrated.json
+data/users.json
+data/app.db
+data/media.temp
+data/logs/
+data/media/

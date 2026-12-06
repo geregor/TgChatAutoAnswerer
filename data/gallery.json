@@ -1,0 +1,36 @@
+{
+  "items": [
+    {
+      "id": "cf7508038bf74e92981773f75437e0d7",
+      "prompt": "A photorealistic full-body portrait of a young Japanese woman in a traditional Japanese room. IMPORTANT: Use the FIRST reference image for her face, identity, facial features, and hairstyle (dark purple hair in high bun or updo style). Use the SECOND reference image for the location and background setting. She has light peachy skin tone, large blue eyes with warm friendly expression, dark purple hair styled in a high bun. She wears a sleeveless deep V-neck purple linen jumpsuit cinched with a wide white obi belt tied in large bow at waist, two cylindrical bamboo containers attached to belt sides, loose pants gathered at ankles, black fingerless gloves to mid-forearm, thin black bands on upper arms, black knee-high tabi boots. She stands gracefully in a traditional Japanese room with tatami mat flooring, shoji screens, calligraphy scroll on wall, bonsai tree on low table. Warm golden sunlight streams through large window creating serene peaceful atmosphere. Natural makeup, confident posture, 160-165cm height, athletic smooth body type. Shot with 85mm lens, soft natural lighting, shallow depth of field, cinematic composition, 3:4 aspect ratio, high detail, photorealistic quality.",
+      "model_id": "b1e38114-d21f-420e-a130-c7b2e00dd672",
+      "image_model": "bytedance-seed/seedream-4.5",
+      "aspect_ratio": "3:4",
+      "images": [
+        {
+          "file": "de15eb094b5544a593f8257a5c40a46c.jpg",
+          "url": "/api/gallery/image/de15eb094b5544a593f8257a5c40a46c.jpg"
+        }
+      ],
+      "created_at": "2026-02-01T21:43:20.370808Z"
+    },
+    {
+      "id": "168297a21d104e4a95e8403b0b455187",
+      "prompt": "Create a highly realistic, passport-style photographic portrait of a real human.\n\nUse the second reference image as the source of the character’s identity and accurately preserve all facial features, face shape, skin tone, eye color and shape, hairstyle, hair texture, and overall likeness.\n\nKeep the original makeup, accessories, jewelry, piercings, glasses, and all visible details exactly as they appear in the reference image. Do not remove or simplify them.\n\nThe subject must be facing directly toward the camera, with a neutral, natural expression, head centered, and symmetrical framing, following passport-style composition.\n\nUse a clean white background, soft even studio lighting, no harsh shadows, and natural realistic skin texture.\n\nThe final image should look like a real official-style photograph of a real person, with high realism, sharp focus, correct proportions, and no artistic stylization.\n\nNo face blending, no identity change, no distortion, no loss of makeup or accessories, no filters, no beauty over-smoothing.",
+      "model_id": "b1e38114-d21f-420e-a130-c7b2e00dd672",
+      "image_model": "google/gemini-3-pro-image-preview",
+      "aspect_ratio": "3:4",
+      "images": [
+        {
+          "file": "29625e0ec62440a3a01ef6e86b11241f.jpg",
+          "url": "/api/gallery/image/29625e0ec62440a3a01ef6e86b11241f.jpg"
+        },
+        {
+          "file": "9dcdd127028648808cccb5b9295ef29d.jpg",
+          "url": "/api/gallery/image/9dcdd127028648808cccb5b9295ef29d.jpg"
+        }
+      ],
+      "created_at": "2026-02-01T10:34:16.720054Z"
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+.app-shell__placeholder {
+  padding: 20px;
+  color: var(--muted);
+}

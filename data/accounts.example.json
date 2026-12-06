@@ -1,0 +1,20 @@
+{
+  "accounts": [
+    {
+      "id": "",
+      "name": "Example Account",
+      "phone": "+1234567890",
+      "username": "",
+      "api_id": 0,
+      "api_hash": "",
+      "session_string": "",
+      "ai_settings": {
+        "system_prompt": "Опишите здесь личность персонажа: кто он/она, стиль общения, тон, ограничения."
+      },
+      "created_at": "",
+      "updated_at": "",
+      "ui_state": {},
+      "chat_settings": {}
+    }
+  ]
+}
